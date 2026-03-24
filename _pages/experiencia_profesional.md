@@ -18,12 +18,13 @@ Para descargar mi CV en formato pdf haz clic [aquí](../assets/pdf/CV_Rodrigo_Mu
 
 Realizo consultorías sobre mitigación e impactos del cambio climático, así como de infraestructura verde, energías renovables, y otras políticas ambientales.
 
+* **Reporte de Clima y Desarrollo para México, Banco Mundial**. Cuantificación de canales de impactos climáticos. Entidades participantes: Banco Mundial. *Dic 2025 – Mar 2026*
 * **Fortalecimiento de capacidades para la toma de decisiones en cambio climático y actualización de la NDC**. Modelador de trayectorias de descarbonización. Entidades participantes: SEMARNAT, INECC, PINCC-UNAM, ICAyCC-UNAM, OSF. *Diciembre 2025 - Actual*
 * **Reporte de Transiciones Climáticas de la UNESCO** Modelaor de índices de exposición y vulnerabilidad y evaluador de políticas. Entidades participantes: UNESCO. *Junio 2024 - Julio 2025*.
 * **Agencia Energética de Jóvenes Expertos de BRICS**. Experto senior en cambio climático y negocios energéticos. Entidades participantes: BRICS Youth Energy Agency. *Junio 2024 - Octubre 2024*
-* **Herramientas científicas para la toma de decisiones en cambio climático en la Ciudad de México** Modelador de escenarios climático. Entidades participantes: CONAHCYT, UNAM.
+* **Herramientas científicas para la toma de decisiones en cambio climático en la Ciudad de México** Modelador de escenarios climático. Entidades participantes: CONAHCYT, UNAM. *Oct 2023 – Dic 2024*
 * **Evaluador de riesgos de estrategias de geoingeniería**. Entidades participantes: Degrees Initiative, UNAM. *Marzo 2024 - Actual*
-* **Consultor técnico especializado en políticas ambientales** Senado de la República, Grupo Parlamentario del Partido Verde. *Octubre 2023 - Actual*
+* **Consultor técnico especializado en políticas ambientales** Senado de la República, Grupo Parlamentario del Partido Verde. *Octubre 2023 - Diciembre 2023*
 
 
 # Universidad Nacional Autónoma De México (UNAM) - Facultad de Ingeniería (FI)

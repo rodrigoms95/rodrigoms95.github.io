@@ -10,13 +10,15 @@ toc_sticky: false
 Aquí podrás encontrar una resumen de mi actividad académica.
 
 
-Para descargar mi CV en formato pdf haz clic [aquí](../assets/pdf/CV_Rodrigo_Munoz_extenso_2025-01.pdf).
+Para descargar mi CV en formato pdf haz clic [aquí](../assets/pdf/CV_Rodrigo_Munoz_extenso_2026-03.pdf) [(Documentos probatorios)](https://drive.google.com/drive/folders/1xlQzQUGuyGLKHmBsmh9COGxlKx_JxnLf?usp=sharing).
 
 
 # Artículos Académicos
 
-* **Muñoz-Sánchez, R.**, Bastien-Olvera, B. A., Calderón, O., Estrada Porrúa, F., & Altamirano, M. (2025). GeoMIP-Pattern – a pattern scaling dataset for efficient generation of custom geoengineering scenarios. Scientific Data, 12(1), 1343. [https://doi.org/10.1038/s41597-025-05496-6](https://doi.org/10.1038/s41597-025-05496-6) [(pdf)](../assets/pdf/GeoMIP-Pattern_a_pattern_scaling_dataset_for_efficient_generation_of_custom_geoengineering_scenarios.pdf)
-* **Muñoz-Sanchez, R.**, Ordoñez, P., Gallego, D., & Ochoa-Moya, C. A. (2023). An objective procedure for rainy season onset and withdrawal dates over the Mexico Valley Basin. Theoretical and Applied Climatology. [https://doi.org/10.1007/s00704-023-04714-8](https://doi.org/10.1007/s00704-023-04714-8) [(pdf)](../assets/pdf/An_objective_procedure_for_rainy_season_onset_and_withdrawal_dates_over_the_Mexico_Valley_Basin.pdf)
+* **Muñoz Sánchez, R.**, Velasco, J. A., Estrada Porrúa, F., & Calderón Bustamante, O. (2026). *Impacts of climate change on electrical subsidies’ public policies: The case of Mexico*. Mitigation and Adaptation Strategies for Global Change, 31(3), 20. [https://doi.org/10.1007/s11027-025-10282-1](https://doi.org/10.1007/s11027-025-10282-1) [(pdf)](../assets/pdf/Impacts_of_climate_change_on_electrical_subsidies'_public_policies_-_the_case_of_Mexico.pdf)
+* Estrada, F., Bastien-Olvera, B. A., Calderon-Bustamante, O., Altamirano, M. A., **Muñoz-Sánchez, R.**, Moreno-Cruz, J., & Botzen, W. (2026). *Economic assessment of SRM under socio-political and geophysical tipping dynamics*. Environmental Research: Climate, 5(1), 015015.[https://doi.org/10.1088/2752-5295/ae33df](https://doi.org/10.1088/2752-5295/ae33df) [(pdf)](../assets/pdf/Economic_assessment_of_SRM_under_sociopolitical_and_geophysical_tipping_dynamics.pdf)
+* **Muñoz-Sánchez, R.**, Bastien-Olvera, B. A., Calderón, O., Estrada Porrúa, F., & Altamirano, M. (2025). *GeoMIP-Pattern – a pattern scaling dataset for efficient generation of custom geoengineering scenarios*. Scientific Data, 12(1), 1343. [https://doi.org/10.1038/s41597-025-05496-6](https://doi.org/10.1038/s41597-025-05496-6) [(pdf)](../assets/pdf/GeoMIP-Pattern_a_pattern_scaling_dataset_for_efficient_generation_of_custom_geoengineering_scenarios.pdf)
+* **Muñoz-Sanchez, R.**, Ordoñez, P., Gallego, D., & Ochoa-Moya, C. A. (2023). *An objective procedure for rainy season onset and withdrawal dates over the Mexico Valley Basin*. Theoretical and Applied Climatology. [https://doi.org/10.1007/s00704-023-04714-8](https://doi.org/10.1007/s00704-023-04714-8) [(pdf)](../assets/pdf/An_objective_procedure_for_rainy_season_onset_and_withdrawal_dates_over_the_Mexico_Valley_Basin.pdf)
 
 
 # Reportes
@@ -49,18 +51,19 @@ Para descargar mi CV en formato pdf haz clic [aquí](../assets/pdf/CV_Rodrigo_Mu
 
 # Participación en proyectos
 
+* **Reporte de Clima y Desarrollo para México, Banco Mundial**. Cuantificación de canales de impactos climáticos. Entidades participantes: Banco Mundial. *Dic 2025 – Mar 2026*
 * **Fortalecimiento de capacidades para la toma de decisiones en cambio climático y actualización de la NDC**. Modelador de trayectorias de descarbonización. Entidades participantes: SEMARNAT, INECC, PINCC-UNAM, ICAyCC-UNAM, OSF. *Diciembre 2025 - Actual*
 * **Reporte de Transiciones Climáticas de la UNESCO** Modelador de índices de exposición y vulnerabilidad y evaluador de políticas. Entidades participantes: UNESCO. *Junio 2024 - Julio 2025*.
 * **Agencia Energética de Jóvenes Expertos de BRICS**. Experto senior en cambio climático y negocios energéticos. Entidades participantes: BRICS Youth Energy Agency. *Junio 2024 - Octubre 2024*
-* **Herramientas científicas para la toma de decisiones en cambio climático en la Ciudad de México** Modelador de escenarios climático. Entidades participantes: CONAHCYT, UNAM.
+* **Herramientas científicas para la toma de decisiones en cambio climático en la Ciudad de México** Modelador de escenarios climático. Entidades participantes: CONAHCYT, UNAM. *Oct 2023 – Dic 2024*
 * **Evaluador de riesgos de estrategias de geoingeniería**. Entidades participantes: Degrees Initiative, UNAM. *Marzo 2024 - Actual*
 
 
 # Cursos impartidos
 
 * *Posgrado*
-    * **Proyectos fotovoltaicos**. Curso de la Especialidad en Ingeniería Sanitaria y Ambiental. Facultad de Ingeniería, UNAM. *Agosto 2024 - Diciembre 2024*.
-    * **Proyectos de infraestructura verde**. Curso de la Especialidad en Ingeniería Sanitaria y Ambiental. Facultad de Ingeniería, UNAM. *Enero 2025 - Julio 2025*.
+    * **Proyectos fotovoltaicos**. Curso de la Especialidad en Ingeniería Sanitaria y Ambiental. Facultad de Ingeniería, UNAM. *Agosto 2024 - Julio 2026*.
+    * **Proyectos de infraestructura verde**. Curso de la Especialidad en Ingeniería Sanitaria y Ambiental. Facultad de Ingeniería, UNAM. *Enero 2025 - Julio 2026*.
 * *Licenciatura*
     * **Transferencia de masa y energía**. Curso de licenciatura de la carrera de ingeniería ambiental. Facultad de Ingeniería, UNAM. *Agosto 2023 – Julio 2025. Curso impartido 4 veces*.
     * **Cambio climático**. Curso de licenciatura de la carrera de ingeniería ambiental. Facultad de Ingeniería, UNAM. *Enero 2024 – Diciembre 2024. Curso impartido 2 veces*.
@@ -94,12 +97,8 @@ Para descargar mi CV en formato pdf haz clic [aquí](../assets/pdf/CV_Rodrigo_Mu
 
 # Participación en congresos
 
-* Calderón O., Estrada F., Altamirano. M, Bastien B., **Muñoz-Sanchez R.** (2025). Assessment of the Impacts and Risks of Climate Change A Probabilistic
-Climate Model Emulator with Solar Radiation Modification (AIRCC-Clim-
-SRM). Simposio Internacional "Clima y Resiliencia: el
-futuro se hace presente". [Póster](https://doi.org/10.13140/RG.2.2.24730.50889)
-* Calderón O., Estrada F., Altamirano. M, Bastien B., **Muñoz-Sanchez R.** (2025). Beneficios de la mitigación de la isla de calor urbana en una megalópolis
-en expansión. Congreso Argentino de meteorología 2025. [Artículo](https://cenamet.org.ar/congremet/wp-content/uploads/2025/11/A2_T251.pdf)
-* Calderón M., **Muñoz-Sanchez R.** (2024). Valor económico del secuestro de carbono en manglares del Parque Nacional Arrecies de Cozumel. 3° Congreso Internacional
-para el Manejo de la Contaminación Ambiental. [Abstract](https://doi.org/10.20937/RICA.CIMCA2024)
+* **Muñoz-Sanchez R.**  Altamirano. M, Calderón O., Estrada F., Bastien B. (2026). Modelling solar radiation modification in process-based integrated assessment models. European Geophysical Union Annual Meeting 2026. [Abstract](https://doi.org/10.5194/egusphere-egu26-15451)
+* Calderón O., Estrada F., Altamirano. M, Bastien B., **Muñoz-Sanchez R.** (2025). Assessment of the Impacts and Risks of Climate Change A Probabilistic Climate Model Emulator with Solar Radiation Modification (AIRCC-Clim-SRM). Simposio Internacional "Clima y Resiliencia: el futuro se hace presente". [Póster](https://doi.org/10.13140/RG.2.2.24730.50889)
+* Altamirano. M, Calderón O., Estrada F., Bastien B., **Muñoz-Sanchez R.** (2025). Beneficios de la mitigación de la isla de calor urbana en una megalópolis en expansión. Congreso Argentino de meteorología 2025. [Artículo](https://cenamet.org.ar/congremet/wp-content/uploads/2025/11/A2_T251.pdf)
+* Calderón M., **Muñoz-Sanchez R.** (2024). Valor económico del secuestro de carbono en manglares del Parque Nacional Arrecies de Cozumel. 3° Congreso Internacional para el Manejo de la Contaminación Ambiental. [Abstract](https://doi.org/10.20937/RICA.CIMCA2024)
 * **Muñoz-Sanchez, R.**, Ordoñez, P., Gallego, D., & Ochoa-Moya, C. A. (2023). An Objective Index for Monsoon Onset and Withdrawal Dates Over the Mexico Valley Basin. 103rd Annual AMS Meeting 2023. [Abstract](https://ams.confex.com/ams/103ANNUAL/meetingapp.cgi/Paper/419268)
