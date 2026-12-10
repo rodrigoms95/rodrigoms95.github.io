@@ -4,8 +4,10 @@ main:
     url: /
   - title: "Blog"
     url: /blog/
-  - title: "Académico"
-    url: /academico/
+  - title: "Investigación"
+    url: /investigacion/
+  - title: "Estudios"
+    url: /estudios/
   - title: "Experiencia Profesional"
     url: /experiencia_profesional/
   - title: "Acerca de"
