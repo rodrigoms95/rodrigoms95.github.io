@@ -1,8 +1,10 @@
 ---
-layout: page
 title: "Estudios"
 permalink: /estudios/
+layout: single
 author_profile: true
+toc: true
+toc_sticky: true
 ---
 
 ## Doctorado - Ciencias atmosféricas

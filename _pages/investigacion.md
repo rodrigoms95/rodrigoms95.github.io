@@ -4,7 +4,7 @@ permalink: /investigacion/
 layout: single
 author_profile: true
 toc: true
-toc_sticky: false
+toc_sticky: true
 ---
 
 Aquí podrás encontrar una resumen de mi actividad académica.
